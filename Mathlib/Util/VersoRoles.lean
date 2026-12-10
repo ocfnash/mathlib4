@@ -158,6 +158,10 @@ def Mathlib.VersoRoles.citationMarkdown : InlineMdRendererOf Mathlib.VersoRoles.
   fun go citation content ↦ do
     return joinInlines (#[#["["]] ++ (← content.mapM go) ++ #[#["][" ++ citation.key ++ "]"]])
 
+-- `@[doc_inline_md]` generates this wrapper without a docstring.
+attribute [inherit_doc Mathlib.VersoRoles.citationMarkdown]
+  Mathlib.VersoRoles.citationMarkdown.mdRenderer
+
 /--
 A verbatim code listing in the language named by the positional argument, as
 in {lit}```` ```code python ````.
