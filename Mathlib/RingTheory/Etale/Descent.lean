@@ -35,7 +35,7 @@ We also provide the corresponding `RingHom.CodescendsAlong` lemmas.
   the finite presentation assumption, but requires showing that projectivity descends
   along faithfully flat base change, which is due to Raynaud and Gruson
   (see {url}`https://stacks.math.columbia.edu/tag/058B`).
-  See {module}`Wanted/RingTheory/Etale/Descent.lean` for the precise statement.
+  See `Wanted/RingTheory/Etale/Descent.lean` for the precise statement.
 -/
 
 public section
